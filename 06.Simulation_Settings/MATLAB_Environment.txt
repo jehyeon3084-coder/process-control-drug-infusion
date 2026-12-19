@@ -1,0 +1,6 @@
+MATLAB Version: 26.1.0.3346908 (R2026a) Update 5
+MATLAB Release: 2026a
+Simulink Version: 26.1
+Simulink Release: (R2026a)
+Operating System: PCWIN64
+Export Date: 2026-12-03 00:33:00
