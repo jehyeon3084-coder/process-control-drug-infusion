@@ -154,6 +154,7 @@ Kc와 KI에 같은 계수 α를 곱하고 τI는 유지했다. α = 0.3–1.0 �
   Detuning_Disturbance/   α = 0.8, 1.0 외란 결과
   Final_Model_Verification/  최종 모델 재실행 검증
 02.MATLAB_Code/           분석 스크립트 (아래 실행 순서 참고)
+03.Simulink_Models/       cpc_drug.mdl(모의환자 플랜트) 및 제어 모델
 04.Figures/               보고서·발표 그림 (PNG)
 05.Analysis_Results/      식별·설계·폐루프 성능 결과표 (CSV/XLSX/MAT)
 06.Simulation_Settings/   제어기·노이즈·포화·계단·필터 설정, MATLAB 환경
@@ -163,17 +164,18 @@ Kc와 KI에 같은 계수 α를 곱하고 τI는 유지했다. α = 0.3–1.0 �
 10.Personal_Assignment/   개인 자유과제 (정규화 모델 + decoupler, 팀 모델과 별개)
 ```
 
-### Simulink 모델 (레포에 포함하지 않음)
+### Simulink 모델
 
-모의환자 모델 `cpc_drug.mdl`은 강의 자료라서 이 레포에 올리지 않았다. 이 모델을 바탕으로 만든 제어 모델(`.slx`)도 플랜트를 그대로 포함하므로 함께 뺐다. 원자료·결과·그림은 모두 들어 있으므로 분석 스크립트는 그대로 실행할 수 있다. 시뮬레이션을 다시 돌리는 `Run_*`, `Create_Final_Models`, `Verify_Final_Models`, `Export_Simulation_Settings`, 중간보고서 `step_identification.m`은 `03.Simulink_Models/`에 아래 모델이 있어야 한다.
+모의환자 모델 `cpc_drug.mdl`은 공정제어 강의에서 제공된 자료이며, 담당 교수님의 허락을 받아 함께 올렸다.
 
 | 파일 | 용도 |
 |---|---|
-| `cpc_drug.mdl` | 모의환자 원본 모델 |
+| `cpc_drug.mdl` | 모의환자 원본 모델 (수정하지 않고 보존) |
 | `cpc_drug_SISO_MAP.slx`, `cpc_drug_SISO_CO.slx` | 단일 루프 추종 |
 | `cpc_drug_closedloop.slx` | MV-SISO 추종 |
 | `cpc_drug_disturbance.slx` | MV-SISO 외란 |
 | `cpc_drug_final.slx`, `cpc_drug_final_disturbance.slx` | 최종 제어기(α = 0.8) 추종·외란 |
+| `drug_PID_basic.slx` | 초기 PID 연결 테스트용 모델 |
 
 ### 분석 스크립트 실행 순서
 
